@@ -206,10 +206,10 @@ export const OFERTA = {
       // "Acesso por 6 meses à plataforma com todas as gravações e conteúdos extras",
     ],
     precoLabel: "6 MESES DE ACESSO",
-    precoDe: "De R$ 3.500",
+    precoDe: "",
     // Preço em 3 partes: prefixo (pequeno) / valor (grande) / sufixo (pequeno).
-    precoPrefixo: "por apenas",
-    precoValor: "R$ 1.997",
+    precoPrefixo: "",
+    precoValor: "R$ 3.500",
     precoSufixo: "à vista",
     cta: "QUERO ME INSCREVER AGORA",
     // Identificador do produto enviado à API de leads (diferencia a oferta).
@@ -243,11 +243,11 @@ export const OFERTA = {
     planos: [
       {
         label: "ACESSO DE 1 ANO",
-        // Selo de campanha exibido sobre o bloco de preço.
-        selo: "BLACK HOLOS",
-        precoDe: "De R$ 6.000",
-        precoPrefixo: "por apenas",
-        precoValor: "R$ 2.997",
+        // Selo de campanha exibido sobre o bloco de preço (vazio = sem selo).
+        selo: "",
+        precoDe: "",
+        precoPrefixo: "",
+        precoValor: "R$ 6.000",
         precoSufixo: "",
         cta: "QUERO O ACESSO DE 1 ANO",
         // Identificador do produto enviado à API de leads (diferencia a oferta).

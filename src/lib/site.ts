@@ -7,19 +7,19 @@
 export const SITE_URL = "https://formacao-nutricao-holistica.rodrigomendanha.com.br/"; // <-- TROCAR pela URL final
 
 // ── Links de CTA (checkout) ───────────────────────────────────────────────
-// Checkout principal — Formação Nutrição Holística, 6 meses (R$ 1.997). Usado como padrão nos CTAs.
+// Checkout principal — Formação Nutrição Holística, 6 meses (R$ 3.500). Usado como padrão nos CTAs.
 export const CHECKOUT_URL =
   "https://pay.simplles.com/DdEHu10if59Scb8H?offerCode=H78XaIAb";
 
-// Checkout do acesso de 1 ano (R$ 2.997, de R$ 6.000).
+// Checkout do acesso de 1 ano (R$ 6.000).
 export const CHECKOUT_URL_ALT =
   "https://pay.simplles.com/DdEHu10if59Scb8H?offerCode=mPIWgkEe";
 
 // Checkout por plano da seção de ofertas.
 export const CHECKOUT = {
-  // Card esquerda: 6 meses de acesso (R$ 1.997).
+  // Card esquerda: 6 meses de acesso (R$ 3.500).
   formacao: CHECKOUT_URL,
-  // Card direita: acesso de 1 ano (R$ 2.997).
+  // Card direita: acesso de 1 ano (R$ 6.000).
   comboAnual: CHECKOUT_URL_ALT,
   comboSemestral: CHECKOUT_URL_ALT,
 };
