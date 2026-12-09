@@ -69,12 +69,25 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
+// Google Tag Manager — container da página.
+const GTM_ID = "GTM-PQ8KR2MV";
+
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="pt-BR" className="antialiased">
       <head>
+        {/* Google Tag Manager (GTM-PQ8KR2MV) — o mais alto possível no <head> */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});`,
+          }}
+        />
+        <script async src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`} />
         {/* Preload das fontes principais (LCP/CLS) — auto-hospedadas */}
         <link
           rel="preload"
@@ -99,6 +112,15 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-screen font-sans bg-paper text-ink">
+        {/* Google Tag Manager (noscript) */}
+        <noscript>
+          <iframe
+            src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+          />
+        </noscript>
         {/* TrackFind Pixel: rodrigomendanha */}
         <Script async src="https://back.trackfind.com.br/api/v1/loader.js?pixel=19c7adea11cf8519aad0c554cd4ab4a2"></Script>
         <ClarityAnalytics />
