@@ -7,19 +7,21 @@
 export const SITE_URL = "https://formacao-nutricao-holistica.rodrigomendanha.com.br/"; // <-- TROCAR pela URL final
 
 // ── Links de CTA (checkout) ───────────────────────────────────────────────
-// Checkout principal — Formação Nutrição Holística, 6 meses (R$ 3.500). Usado como padrão nos CTAs.
-export const CHECKOUT_URL =
-  "https://pay.simplles.com/DdEHu10if59Scb8H?offerCode=H78XaIAb";
+// Formulário de aplicação — destino de TODOS os botões de inscrição da página.
+// Do formulário a pessoa segue para o WhatsApp.
+export const FORM_URL = "https://aplicacao-nutricao-holistica.vercel.app/";
 
-// Checkout do acesso de 1 ano (R$ 6.000).
-export const CHECKOUT_URL_ALT =
-  "https://pay.simplles.com/DdEHu10if59Scb8H?offerCode=mPIWgkEe";
+// Destino padrão dos CTAs (hoje: o formulário de aplicação).
+export const CHECKOUT_URL = FORM_URL;
+
+// Destino do plano de 1 ano (hoje: o mesmo formulário).
+export const CHECKOUT_URL_ALT = FORM_URL;
 
 // Checkout por plano da seção de ofertas.
 export const CHECKOUT = {
-  // Card esquerda: 6 meses de acesso (R$ 3.500).
+  // Card esquerda: 6 meses de acesso.
   formacao: CHECKOUT_URL,
-  // Card direita: acesso de 1 ano (R$ 6.000).
+  // Card direita: acesso de 1 ano.
   comboAnual: CHECKOUT_URL_ALT,
   comboSemestral: CHECKOUT_URL_ALT,
 };

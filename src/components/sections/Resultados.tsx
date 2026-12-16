@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { RESULTADOS } from "@/lib/data";
-import { ScrollCta } from "@/components/ui/ScrollCta";
+import { CheckoutButton } from "@/components/ui/CheckoutButton";
 import { cn } from "@/lib/utils";
 
 const GAP = 16; // px — precisa bater com o `gap-4` do track
@@ -149,7 +149,7 @@ export function Resultados() {
         </div>
 
         <div className="mt-12 text-center">
-          <ScrollCta>{RESULTADOS.cta}</ScrollCta>
+          <CheckoutButton>{RESULTADOS.cta}</CheckoutButton>
         </div>
       </div>
     </section>

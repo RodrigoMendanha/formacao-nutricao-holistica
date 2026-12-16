@@ -4,7 +4,7 @@ import { useState } from "react";
 import { ChevronDown } from "lucide-react";
 import { FAQ } from "@/lib/data";
 import { WHATSAPP_LINK } from "@/lib/site";
-import { ScrollCta } from "@/components/ui/ScrollCta";
+import { CheckoutButton } from "@/components/ui/CheckoutButton";
 import { cn } from "@/lib/utils";
 
 /**
@@ -70,7 +70,7 @@ export function Faq() {
         {/* Dois CTAs */}
         <div className="mt-12 flex flex-col items-center justify-center gap-4 sm:flex-row">
           {/* Primário → rola até a seção de inscrição (#inscricao), sem alterar a URL */}
-          <ScrollCta className="w-full sm:w-auto">{FAQ.ctaPrimario}</ScrollCta>
+          <CheckoutButton className="w-full sm:w-auto">{FAQ.ctaPrimario}</CheckoutButton>
 
           {/* Secundário → WhatsApp */}
           <a

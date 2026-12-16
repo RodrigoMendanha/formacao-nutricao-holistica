@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { BookOpen, ChevronDown } from "lucide-react";
 import { EMENTA } from "@/lib/data";
-import { ScrollCta } from "@/components/ui/ScrollCta";
+import { CheckoutButton } from "@/components/ui/CheckoutButton";
 import { cn } from "@/lib/utils";
 
 /**
@@ -86,7 +86,7 @@ export function Ementa() {
         </ul>
 
         <div className="mt-12 text-center">
-          <ScrollCta>{EMENTA.cta}</ScrollCta>
+          <CheckoutButton>{EMENTA.cta}</CheckoutButton>
         </div>
       </div>
     </section>

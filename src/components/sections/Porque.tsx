@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { PORQUE } from "@/lib/data";
-import { ScrollCta } from "@/components/ui/ScrollCta";
+import { CheckoutButton } from "@/components/ui/CheckoutButton";
 
 /** "Por que é a sua melhor decisão" — 3 blocos de argumentação. */
 export function Porque() {
@@ -44,7 +44,7 @@ export function Porque() {
         </div>
 
         <div className="mt-12 text-center">
-          <ScrollCta>{PORQUE.cta}</ScrollCta>
+          <CheckoutButton>{PORQUE.cta}</CheckoutButton>
         </div>
       </div>
     </section>
