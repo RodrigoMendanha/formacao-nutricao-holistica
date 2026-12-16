@@ -95,6 +95,7 @@ export function Oferta() {
               <span className="inline-block self-center rounded-full bg-white px-3 py-1 text-[11px] font-bold uppercase tracking-widest text-[#1f5a45]">
                 {formacao.precoLabel}
               </span>
+              {formacao.precoValor && (
               <div className="mt-3">
                 <Preco
                   de={formacao.precoDe}
@@ -104,6 +105,7 @@ export function Oferta() {
                   valorClassName="text-4xl"
                 />
               </div>
+              )}
               <CheckoutButton
                 href={CHECKOUT.formacao}
                 ticket={formacao.produto}
@@ -178,9 +180,11 @@ export function Oferta() {
                     {combo.bonus.descricao}
                   </p>
                   <div className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1.5">
-                    <span className="text-xs text-ink-light/70">
-                      Valor: <span className="line-through">{combo.bonus.valor}</span>
-                    </span>
+                    {combo.bonus.valor && (
+                      <span className="text-xs text-ink-light/70">
+                        Valor: <span className="line-through">{combo.bonus.valor}</span>
+                      </span>
+                    )}
                     <span className="rounded-full bg-white px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wide text-[#1f5a45]">
                       {combo.bonus.nota}
                     </span>
@@ -212,6 +216,7 @@ export function Oferta() {
                   <span className="inline-block self-center rounded-full bg-white px-3 py-1 text-[11px] font-bold uppercase tracking-widest text-[#1f5a45]">
                     {plano.label}
                   </span>
+                  {plano.precoValor && (
                   <div className="mt-3">
                     <Preco
                       de={plano.precoDe}
@@ -221,6 +226,7 @@ export function Oferta() {
                       valorClassName="text-4xl"
                     />
                   </div>
+                  )}
                   <CheckoutButton
                     href={i === 0 ? CHECKOUT.comboAnual : CHECKOUT.comboSemestral}
                     ticket={plano.produto}

@@ -209,9 +209,10 @@ export const OFERTA = {
     precoDe: "",
     // Preço em 3 partes: prefixo (pequeno) / valor (grande) / sufixo (pequeno).
     precoPrefixo: "",
-    precoValor: "R$ 3.500",
-    precoSufixo: "à vista",
-    cta: "QUERO ME INSCREVER AGORA",
+    // Sem valores na página: deixe vazio para não exibir preço.
+    precoValor: "",
+    precoSufixo: "",
+    cta: "QUERO ME INSCREVER",
     // Identificador do produto enviado à API de leads (diferencia a oferta).
     produto: "Formação Nutrição Holística (6 meses)",
   },
@@ -237,7 +238,8 @@ export const OFERTA = {
       etiqueta: "BÔNUS EXCLUSIVO DO ACESSO DE 1 ANO",
       nome: "Holohacking",
       descricao: "Software da Nutrição Holística",
-      valor: "R$ 997",
+      // Valor do bônus (vazio = não exibe).
+      valor: "",
       nota: "Incluso no acesso de 1 ano",
     },
     planos: [
@@ -247,9 +249,9 @@ export const OFERTA = {
         selo: "",
         precoDe: "",
         precoPrefixo: "",
-        precoValor: "R$ 6.000",
+        precoValor: "",
         precoSufixo: "",
-        cta: "QUERO O ACESSO DE 1 ANO",
+        cta: "QUERO ME INSCREVER",
         // Identificador do produto enviado à API de leads (diferencia a oferta).
         produto: "Formação + Meta Nutri Academy (Anual)",
       },

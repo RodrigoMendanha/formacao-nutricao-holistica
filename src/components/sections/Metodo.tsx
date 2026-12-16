@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { METODO } from "@/lib/data";
-import { ScrollCta } from "@/components/ui/ScrollCta";
+import { CheckoutButton } from "@/components/ui/CheckoutButton";
 import { cn } from "@/lib/utils";
 import { Globe, ListChecks, Star, Check, type LucideIcon } from "lucide-react";
 
@@ -72,7 +72,7 @@ export function Metodo() {
         </div>
 
         <div className="mt-12 text-center">
-          <ScrollCta>{METODO.cta}</ScrollCta>
+          <CheckoutButton>{METODO.cta}</CheckoutButton>
         </div>
       </div>
     </section>

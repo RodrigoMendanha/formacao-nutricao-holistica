@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { HERO } from "@/lib/data";
-import { ScrollCta } from "@/components/ui/ScrollCta";
+import { CheckoutButton } from "@/components/ui/CheckoutButton";
 
 /**
  * Hero — banner_hero.png (banner largo já composto, com área clara central
@@ -53,7 +53,7 @@ export function Hero() {
           {HERO.subtitulo}
         </p>
 
-        <ScrollCta className="mt-2 w-full max-w-md sm:w-auto">{HERO.cta}</ScrollCta>
+        <CheckoutButton className="mt-2 w-full max-w-md sm:w-auto">{HERO.cta}</CheckoutButton>
       </div>
     </section>
   );
